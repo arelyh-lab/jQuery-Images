@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 20px;
+}
+
+#gallery {
+    max-width: 800px;
+    margin: auto;
+}
+
+#main-photo img {
+    width: 400px;
+    height: auto;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+#thumbnails {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+#thumbnails img {
+    width: 100px;
+    height: auto;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: 2px solid transparent;
+}
+
+#thumbnails img:hover {
+    border: 2px solid darkgreen;
+    box-shadow: 0 0 10px #333;
+}
